@@ -1,21 +1,47 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg" />
-    <img src="./assets/profile-hero-dark.svg" width="100%" alt="Kyaw Zin Win — AI and Software Engineering. Computer Vision, Machine Learning and Full-Stack Development." />
-  </picture>
+  <a href="https://github.com/KyawZinWin999333/KyawZinWin999333/blob/main/assets/profile-cube.stl" title="Open the cube in GitHub’s 3D viewer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cube-dark.gif" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile-cube-light.gif" />
+      <img src="./assets/profile-cube-dark.gif" width="100%" alt="Kyaw Zin Win — AI and Software Engineering. Computer Vision, Machine Learning, Full-Stack Development. Open the rotating cube in 3D." />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <sub>Final-year Computer Science student at Albukhary International University, Malaysia</sub><br />
-  <strong>● Open to internships starting March 2027</strong>
+  <strong>Final-year Computer Science Student</strong><br />
+  Albukhary International University · Malaysia
 </p>
 
 <p align="center">
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#technology-stack">Tech stack</a> &nbsp;·&nbsp;
-  <a href="#github-activity">GitHub activity</a> &nbsp;·&nbsp;
-  <a href="https://github.com/KyawZinWin999333?tab=repositories">Repositories ↗</a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-status-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile-status-light.svg" />
+      <img src="./assets/profile-status-dark.svg" width="354" alt="Open to internships starting March 2027" />
+    </picture>
+</p>
+
+<p align="center">
+  <a href="#featured-projects"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-nav-projects-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile-nav-projects-light.svg" />
+      <img src="./assets/profile-nav-projects-dark.svg" width="116" alt="Featured projects" />
+    </picture></a>
+  <a href="#technology-stack"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-nav-stack-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile-nav-stack-light.svg" />
+      <img src="./assets/profile-nav-stack-dark.svg" width="132" alt="Technology stack" />
+    </picture></a>
+  <a href="#github-activity"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-nav-activity-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile-nav-activity-light.svg" />
+      <img src="./assets/profile-nav-activity-dark.svg" width="162" alt="GitHub activity" />
+    </picture></a>
+  <a href="https://github.com/KyawZinWin999333?tab=repositories"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-nav-repos-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile-nav-repos-light.svg" />
+      <img src="./assets/profile-nav-repos-dark.svg" width="146" alt="All repositories" />
+    </picture></a>
 </p>
 
 ---
@@ -78,4 +104,3 @@ I build intelligent software around real problems — from training computer vis
 </p>
 
 <!-- Add verified LinkedIn and portfolio links in the header when available. -->
-

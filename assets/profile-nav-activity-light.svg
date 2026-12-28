@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="36" viewBox="0 0 162 36" role="img" aria-label="GitHub Activity">
+<rect x=".5" y=".5" width="161" height="35" rx="9" fill="#F2F7F7" stroke="#CADFDC"/>
+<g transform="translate(10 8) scale(.82)" fill="none" stroke="#167C75" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18M5 15l4-4 4 2 6-8"/><path d="M15 5h4v4"/></g>
+<text x="35" y="23" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#285B60">GitHub Activity</text>
+</svg>
