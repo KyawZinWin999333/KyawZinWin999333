@@ -1,0 +1,31 @@
+name: Refresh profile activity
+
+# Manual refresh only. No scheduled commits or token setup is required.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'KyawZinWin999333/KyawZinWin999333'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the profile repository
+        uses: actions/checkout@v7
+      - name: Read GitHub activity and render the chart
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_github_activity.py
+      - name: Commit refreshed activity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-activity.svg assets/github-activity.json
+          if git diff --cached --quiet; then
+            echo "No changes to activity data."
+          else
+            git commit -m "docs: refresh GitHub activity snapshot"
+            git push
+          fi

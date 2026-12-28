@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-28",
+  "public_repositories": 10,
+  "rolling_year_contributions": 76,
+  "months": [
+    {
+      "month": "2026-01",
+      "count": 0
+    },
+    {
+      "month": "2026-02",
+      "count": 0
+    },
+    {
+      "month": "2026-03",
+      "count": 0
+    },
+    {
+      "month": "2026-04",
+      "count": 0
+    },
+    {
+      "month": "2026-05",
+      "count": 6
+    },
+    {
+      "month": "2026-06",
+      "count": 16
+    },
+    {
+      "month": "2026-07",
+      "count": 0
+    },
+    {
+      "month": "2026-08",
+      "count": 0
+    },
+    {
+      "month": "2026-09",
+      "count": 0
+    },
+    {
+      "month": "2026-10",
+      "count": 2
+    },
+    {
+      "month": "2026-11",
+      "count": 0
+    },
+    {
+      "month": "2026-12",
+      "count": 52
+    }
+  ]
+}

@@ -1,81 +1,79 @@
+<h1 align="center">Kyaw Zin Win</h1>
+
 <p align="center">
-  <img src="./assets/profile-banner.png" alt="Kyaw Zin Win — AI and Software Engineering" width="100%" />
+  <strong>AI &amp; Software Engineering</strong><br />
+  Computer Vision &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Full-Stack Development
 </p>
 
 <p align="center">
-  <strong>Final-year Computer Science student</strong> · Albukhary International University, Malaysia
-  <br />
-  <strong>Open to internships from March 2027</strong> · Kedah, Malaysia
+  <sub>Final-year Computer Science student at Albukhary International University, Malaysia</sub><br />
+  <strong>● Open to internships starting March 2027</strong>
 </p>
 
-I build intelligent software systems, from training computer vision models to developing reliable APIs and responsive web applications. I am interested in AI engineering, machine learning and full-stack software development.
+<p align="center">
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#technology-stack">Tech stack</a> &nbsp;·&nbsp;
+  <a href="#github-activity">GitHub activity</a> &nbsp;·&nbsp;
+  <a href="https://github.com/KyawZinWin999333?tab=repositories">Repositories ↗</a>
+</p>
 
-## Featured work
+---
 
-### [VisionGuard AI](https://github.com/KyawZinWin999333/VisionGuard-AI)
+## About me
 
-**Computer vision · AI engineering · Flagship project**
+I build intelligent software around real problems — from training computer vision models and engineering backend services to developing usable interfaces and analyzing data. My focus is practical AI, reliable software, and continuous learning.
 
-An end-to-end workplace PPE monitoring prototype with custom object detection, worker tracking, temporal evidence evaluation and a human-review dashboard.
+- **Currently building:** MalayMate, my final-year project for practical Bahasa Melayu learning.
+- **Interested in:** AI engineering, computer vision, machine learning and software engineering.
 
-| 87.0% | 82.5% | 27.4 FPS |
-| :---: | :---: | :---: |
-| Detector mAP@50 | Detector recall | Video pipeline throughput |
+## Technology stack
 
-<sub>Reported evaluation results: detector test split and extended video pipeline at 960 px. Local prototype; not a certified safety system.</sub>
+**Languages & AI**
 
-`YOLO11n` `PyTorch` `OpenCV` `ByteTrack` `FastAPI` `React`
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,js,ts,pytorch,opencv&amp;theme=dark" alt="Python, Java, JavaScript, TypeScript, PyTorch, OpenCV" />
+</p>
 
-[Source code](https://github.com/KyawZinWin999333/VisionGuard-AI) · [Watch demo](https://youtu.be/fn5oBB4Hs-s) · [System architecture](https://github.com/KyawZinWin999333/VisionGuard-AI/blob/main/docs/ARCHITECTURE.md)
+**Application development**
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KyawZinWin999333/dayvia">Dayvia</a></h3>
-      <strong>Intelligent productivity</strong>
-      <p>Natural-language task capture, deadline-aware planning and collaborative document management for students.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Firebase</code></p>
-      <a href="https://github.com/KyawZinWin999333/dayvia">Source &amp; documentation ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KyawZinWin999333/lostlink-ai">LostLink AI</a></h3>
-      <strong>Full-stack application</strong>
-      <p>Intelligent lost-and-found matching with community channels and structured ownership verification.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Supabase</code></p>
-      <a href="https://github.com/KyawZinWin999333/lostlink-ai">Source</a> · <a href="https://lostlink-ai-kappa.vercel.app/">Live app ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KyawZinWin999333/hotelscope">HotelScope</a></h3>
-      <strong>Data analytics &amp; visualization</strong>
-      <p>University team project exploring 86,637 cleaned hotel booking records, cancellation patterns and pricing insights.</p>
-      <p><code>Python</code> <code>pandas</code> <code>Streamlit</code></p>
-      <a href="https://github.com/KyawZinWin999333/hotelscope">Source</a> · <a href="https://hotelscope-ccs3133.streamlit.app/">Live dashboard ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>MalayMate</h3>
-      <strong>Final-year project · In development</strong>
-      <p>Interactive platform helping international students learn practical Bahasa Melayu through lessons, speaking practice and gamification.</p>
-      <p><code>EdTech</code> <code>React</code> <code>Personalized learning</code></p>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,fastapi,vite,tailwind,html,css&amp;theme=dark" alt="React, FastAPI, Vite, Tailwind CSS, HTML, CSS" />
+</p>
 
-## Technical toolkit
+**Data, cloud & development tools**
 
-| Focus | Technologies |
-| :--- | :--- |
-| AI & computer vision | `Python` `PyTorch` `YOLO` `OpenCV` `CUDA` |
-| Software engineering | `Java` `TypeScript` `JavaScript` `React` `FastAPI` |
-| Data & backend | `SQL` `PostgreSQL` `SQLite` `Firebase` `Supabase` |
-| Analytics & delivery | `pandas` `NumPy` `Streamlit` `Plotly` `Git` `pytest` |
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,supabase,git,github&amp;theme=dark" alt="PostgreSQL, SQLite, Firebase, Supabase, Git, GitHub" />
+</p>
+
+<sub>Additional project experience: YOLO, ByteTrack, CUDA inference, SQLAlchemy, pandas, NumPy, Streamlit, Plotly and pytest.</sub>
+
+## Featured projects
+
+| Project | What I built | Explore |
+| :--- | :--- | :--- |
+| **VisionGuard AI** | Real-time PPE detection, worker tracking and a temporal human-review dashboard. Reported 87.0% mAP@50 and 27.4 FPS in documented tests. | [Code](https://github.com/KyawZinWin999333/VisionGuard-AI) · [Demo](https://youtu.be/fn5oBB4Hs-s) |
+| **Dayvia** | Natural-language task capture, scheduling, collaboration and student document management. | [Code](https://github.com/KyawZinWin999333/dayvia) |
+| **LostLink AI** | Lost-and-found item matching and ownership-verification workflows. | [Code](https://github.com/KyawZinWin999333/lostlink-ai) · [Live](https://lostlink-ai-kappa.vercel.app/) |
+| **HotelScope** | Team-built analytics dashboard exploring 86,637 cleaned hotel bookings. | [Code](https://github.com/KyawZinWin999333/hotelscope) · [Live](https://hotelscope-ccs3133.streamlit.app/) |
+
+<sub>VisionGuard AI is a local research prototype, not a certified safety system. Model accuracy and video throughput are reported under their separate evaluation conditions.</sub>
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/KyawZinWin999333">
+    <img src="./assets/github-activity.svg" width="100%" alt="GitHub activity statistics and monthly contribution chart, with last-updated date" />
+  </a>
+</p>
+
+<sub>GitHub-visible contribution counts, not a measure of technical proficiency. The current month's count is month-to-date. See the native contribution graph on my profile for live activity.</sub>
 
 ---
 
 <p align="center">
-  <strong>Let's build software that makes a difference.</strong><br />
-  <a href="https://github.com/KyawZinWin999333?tab=repositories">Explore my repositories ↗</a>
+  <strong>Always learning. Building with purpose.</strong><br />
+  <a href="https://github.com/KyawZinWin999333?tab=repositories">Explore my work ↗</a>
 </p>
 
-<!-- Add your verified LinkedIn and portfolio URL here when ready. -->
+<!-- Add verified LinkedIn and portfolio links in the header when available. -->
