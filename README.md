@@ -1,8 +1,9 @@
-<h1 align="center">Kyaw Zin Win</h1>
-
 <p align="center">
-  <strong>AI &amp; Software Engineering</strong><br />
-  Computer Vision &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Full-Stack Development
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg" />
+    <img src="./assets/profile-hero-dark.svg" width="100%" alt="Kyaw Zin Win — AI and Software Engineering. Computer Vision, Machine Learning and Full-Stack Development." />
+  </picture>
 </p>
 
 <p align="center">
@@ -77,3 +78,4 @@ I build intelligent software around real problems — from training computer vis
 </p>
 
 <!-- Add verified LinkedIn and portfolio links in the header when available. -->
+
