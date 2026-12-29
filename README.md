@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d1f83625-27f8-4f7c-afd0-37eb05d52c43" /><p align="center">
+<p align="center">
   <a href="https://github.com/KyawZinWin999333/KyawZinWin999333/blob/main/assets/profile-cube.stl" title="Open the cube in GitHub’s 3D viewer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cube-dark.gif" />
